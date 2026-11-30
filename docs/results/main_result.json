@@ -1,24 +1,501 @@
 {
-  "base_date": "20261129",
-  "T": null,
-  "note": "20261129 는 휴장일(주말) — 종료 (exit 3)",
+  "base_date": "20261130",
+  "T": "20261127",
+  "note": null,
   "top_n": 20,
-  "exit_code": 3,
-  "total_sec": 0.0,
-  "combos": [],
+  "exit_code": 0,
+  "total_sec": 96.6,
+  "combos": [
+    {
+      "market": "KOSPI",
+      "period": "1d",
+      "ok": true,
+      "window": {
+        "ref_date": "20261127",
+        "from": "20261127",
+        "base_date": "20261126"
+      },
+      "from": "20261127",
+      "base_date": "20261126",
+      "n_calc_rows": 802,
+      "market_ret": 4.340073993729865,
+      "inputs": {
+        "n_price_change": 935,
+        "n_delisted_rows": 0,
+        "index_rows": 2,
+        "n_market_cap": 935
+      },
+      "excess_stats": {
+        "count": 802.0,
+        "mean": -0.727,
+        "std": 3.803,
+        "min": -12.12,
+        "25%": -3.271,
+        "50%": -1.327,
+        "75%": 1.141,
+        "max": 22.309
+      },
+      "error": null,
+      "error_class": null,
+      "timings": {
+        "window": 2.53,
+        "index_ohlcv": 19.03,
+        "price_change": 2.71,
+        "calc": 0.01,
+        "rank": 0.01
+      },
+      "n_ranked": 40
+    },
+    {
+      "market": "KOSPI",
+      "period": "1w",
+      "ok": true,
+      "window": {
+        "ref_date": "20261120",
+        "from": "20261120",
+        "base_date": "20261119"
+      },
+      "from": "20261120",
+      "base_date": "20261119",
+      "n_calc_rows": 805,
+      "market_ret": -4.3249271588142175,
+      "inputs": {
+        "n_price_change": 935,
+        "n_delisted_rows": 0,
+        "index_rows": 7,
+        "n_market_cap": 935
+      },
+      "excess_stats": {
+        "count": 805.0,
+        "mean": 3.669,
+        "std": 6.402,
+        "min": -21.031,
+        "25%": 0.293,
+        "50%": 3.445,
+        "75%": 5.866,
+        "max": 47.523
+      },
+      "error": null,
+      "error_class": null,
+      "timings": {
+        "window": 2.56,
+        "index_ohlcv": 1.26,
+        "price_change": 2.48,
+        "calc": 0.01,
+        "rank": 0.01
+      },
+      "n_ranked": 40
+    },
+    {
+      "market": "KOSPI",
+      "period": "1m",
+      "ok": true,
+      "window": {
+        "ref_date": "20261027",
+        "from": "20261027",
+        "base_date": "20261026"
+      },
+      "from": "20261027",
+      "base_date": "20261026",
+      "n_calc_rows": 806,
+      "market_ret": -10.125112670880354,
+      "inputs": {
+        "n_price_change": 940,
+        "n_delisted_rows": 5,
+        "index_rows": 25,
+        "n_market_cap": 935
+      },
+      "excess_stats": {
+        "count": 806.0,
+        "mean": 6.692,
+        "std": 14.494,
+        "min": -47.767,
+        "25%": -0.467,
+        "50%": 6.835,
+        "75%": 12.355,
+        "max": 128.062
+      },
+      "error": null,
+      "error_class": null,
+      "timings": {
+        "window": 2.64,
+        "index_ohlcv": 1.28,
+        "price_change": 2.55,
+        "calc": 0.01,
+        "rank": 0.01
+      },
+      "n_ranked": 40
+    },
+    {
+      "market": "KOSPI",
+      "period": "6m",
+      "ok": true,
+      "window": {
+        "ref_date": "20260527",
+        "from": "20260527",
+        "base_date": "20260526"
+      },
+      "from": "20260527",
+      "base_date": "20260526",
+      "n_calc_rows": 809,
+      "market_ret": -38.91675810281689,
+      "inputs": {
+        "n_price_change": 948,
+        "n_delisted_rows": 15,
+        "index_rows": 127,
+        "n_market_cap": 935
+      },
+      "excess_stats": {
+        "count": 809.0,
+        "mean": 15.799,
+        "std": 25.754,
+        "min": -39.52,
+        "25%": 0.796,
+        "50%": 15.722,
+        "75%": 28.751,
+        "max": 190.47
+      },
+      "error": null,
+      "error_class": null,
+      "timings": {
+        "window": 2.53,
+        "index_ohlcv": 1.27,
+        "price_change": 3.17,
+        "calc": 0.01,
+        "rank": 0.01
+      },
+      "n_ranked": 40
+    },
+    {
+      "market": "KOSPI",
+      "period": "1y",
+      "ok": true,
+      "window": {
+        "ref_date": "20251127",
+        "from": "20251127",
+        "base_date": "20251126"
+      },
+      "from": "20251127",
+      "base_date": "20251126",
+      "n_calc_rows": 815,
+      "market_ret": 24.106067606359225,
+      "inputs": {
+        "n_price_change": 959,
+        "n_delisted_rows": 28,
+        "index_rows": 246,
+        "n_market_cap": 935
+      },
+      "excess_stats": {
+        "count": 815.0,
+        "mean": -35.889,
+        "std": 40.812,
+        "min": -110.738,
+        "25%": -57.368,
+        "50%": -40.449,
+        "75%": -23.256,
+        "max": 383.087
+      },
+      "error": null,
+      "error_class": null,
+      "timings": {
+        "window": 2.93,
+        "index_ohlcv": 1.34,
+        "price_change": 5.04,
+        "calc": 0.01,
+        "rank": 0.01
+      },
+      "n_ranked": 40
+    },
+    {
+      "market": "KOSDAQ",
+      "period": "1d",
+      "ok": true,
+      "window": {
+        "ref_date": "20261127",
+        "from": "20261127",
+        "base_date": "20261126"
+      },
+      "from": "20261127",
+      "base_date": "20261126",
+      "n_calc_rows": 1613,
+      "market_ret": 8.125543304204609,
+      "inputs": {
+        "n_price_change": 1836,
+        "n_delisted_rows": 0,
+        "index_rows": 2,
+        "n_market_cap": 1836
+      },
+      "excess_stats": {
+        "count": 1613.0,
+        "mean": -2.734,
+        "std": 5.085,
+        "min": -20.241,
+        "25%": -6.248,
+        "50%": -3.544,
+        "75%": -0.121,
+        "max": 21.874
+      },
+      "error": null,
+      "error_class": null,
+      "timings": {
+        "window": 0.0,
+        "index_ohlcv": 1.25,
+        "price_change": 2.35,
+        "calc": 0.01,
+        "rank": 0.01
+      },
+      "n_ranked": 40
+    },
+    {
+      "market": "KOSDAQ",
+      "period": "1w",
+      "ok": true,
+      "window": {
+        "ref_date": "20261120",
+        "from": "20261120",
+        "base_date": "20261119"
+      },
+      "from": "20261120",
+      "base_date": "20261119",
+      "n_calc_rows": 1615,
+      "market_ret": 3.5309063827923204,
+      "inputs": {
+        "n_price_change": 1836,
+        "n_delisted_rows": 1,
+        "index_rows": 7,
+        "n_market_cap": 1836
+      },
+      "excess_stats": {
+        "count": 1615.0,
+        "mean": -2.516,
+        "std": 10.338,
+        "min": -38.751,
+        "25%": -7.348,
+        "50%": -3.791,
+        "75%": 0.323,
+        "max": 101.353
+      },
+      "error": null,
+      "error_class": null,
+      "timings": {
+        "window": 0.0,
+        "index_ohlcv": 1.29,
+        "price_change": 2.81,
+        "calc": 0.01,
+        "rank": 0.01
+      },
+      "n_ranked": 40
+    },
+    {
+      "market": "KOSDAQ",
+      "period": "1m",
+      "ok": true,
+      "window": {
+        "ref_date": "20261027",
+        "from": "20261027",
+        "base_date": "20261026"
+      },
+      "from": "20261027",
+      "base_date": "20261026",
+      "n_calc_rows": 1608,
+      "market_ret": -2.5054660964508257,
+      "inputs": {
+        "n_price_change": 1825,
+        "n_delisted_rows": 5,
+        "index_rows": 25,
+        "n_market_cap": 1836
+      },
+      "excess_stats": {
+        "count": 1608.0,
+        "mean": -2.305,
+        "std": 17.449,
+        "min": -62.032,
+        "25%": -11.871,
+        "50%": -3.545,
+        "75%": 4.681,
+        "max": 120.087
+      },
+      "error": null,
+      "error_class": null,
+      "timings": {
+        "window": 0.0,
+        "index_ohlcv": 1.32,
+        "price_change": 2.68,
+        "calc": 0.01,
+        "rank": 0.01
+      },
+      "n_ranked": 40
+    },
+    {
+      "market": "KOSDAQ",
+      "period": "6m",
+      "ok": true,
+      "window": {
+        "ref_date": "20260527",
+        "from": "20260527",
+        "base_date": "20260526"
+      },
+      "from": "20260527",
+      "base_date": "20260526",
+      "n_calc_rows": 1581,
+      "market_ret": -39.532801146249106,
+      "inputs": {
+        "n_price_change": 1822,
+        "n_delisted_rows": 36,
+        "index_rows": 127,
+        "n_market_cap": 1836
+      },
+      "excess_stats": {
+        "count": 1581.0,
+        "mean": 9.227,
+        "std": 29.049,
+        "min": -52.023,
+        "25%": -8.7,
+        "50%": 6.262,
+        "75%": 22.479,
+        "max": 416.305
+      },
+      "error": null,
+      "error_class": null,
+      "timings": {
+        "window": 0.0,
+        "index_ohlcv": 1.34,
+        "price_change": 3.8,
+        "calc": 0.01,
+        "rank": 0.01
+      },
+      "n_ranked": 40
+    },
+    {
+      "market": "KOSDAQ",
+      "period": "1y",
+      "ok": true,
+      "window": {
+        "ref_date": "20251127",
+        "from": "20251127",
+        "base_date": "20251126"
+      },
+      "from": "20251127",
+      "base_date": "20251126",
+      "n_calc_rows": 1553,
+      "market_ret": -19.186841745315284,
+      "inputs": {
+        "n_price_change": 1810,
+        "n_delisted_rows": 70,
+        "index_rows": 246,
+        "n_market_cap": 1836
+      },
+      "excess_stats": {
+        "count": 1553.0,
+        "mean": 4.732,
+        "std": 62.606,
+        "min": -73.242,
+        "25%": -25.538,
+        "50%": -8.056,
+        "75%": 14.619,
+        "max": 996.965
+      },
+      "error": null,
+      "error_class": null,
+      "timings": {
+        "window": 0.0,
+        "index_ohlcv": 1.32,
+        "price_change": 5.17,
+        "calc": 0.01,
+        "rank": 0.01
+      },
+      "n_ranked": 40
+    }
+  ],
   "failures": [],
-  "universes": {},
-  "warnings": [],
+  "universes": {
+    "KOSPI": {
+      "steps": [
+        [
+          "listed",
+          935
+        ],
+        [
+          "-etf",
+          935
+        ],
+        [
+          "-etn",
+          935
+        ],
+        [
+          "-spac",
+          935
+        ],
+        [
+          "-preferred",
+          828
+        ],
+        [
+          "-administrative(미적용)",
+          828
+        ]
+      ],
+      "warnings": [
+        "[KOSPI] exclude.administrative=true 이지만 관리종목 목록이 제공되지 않음(판별 소스 미확정, docs/administrative_issue.md) — -administrative 필터 미적용"
+      ]
+    },
+    "KOSDAQ": {
+      "steps": [
+        [
+          "listed",
+          1836
+        ],
+        [
+          "-etf",
+          1836
+        ],
+        [
+          "-etn",
+          1836
+        ],
+        [
+          "-spac",
+          1768
+        ],
+        [
+          "-preferred",
+          1766
+        ],
+        [
+          "-administrative",
+          1627
+        ]
+      ],
+      "warnings": []
+    }
+  },
+  "warnings": [
+    "[KOSPI] exclude.administrative=true 이지만 관리종목 목록이 제공되지 않음(판별 소스 미확정, docs/administrative_issue.md) — -administrative 필터 미적용"
+  ],
   "failure": null,
   "timings": {
-    "resolve_base_date": 0.0
+    "resolve_base_date": 3.89,
+    "etf_tickers": 5.03,
+    "etn_tickers": 1.0,
+    "KOSPI/listed": 1.92,
+    "KOSPI/administrative": 2.93,
+    "KOSPI/market_cap": 1.53,
+    "KOSDAQ/listed": 1.91,
+    "KOSDAQ/administrative": 0.0,
+    "KOSDAQ/market_cap": 1.62
   },
   "fetch_stats": {
-    "network_calls": 0,
-    "cache_hits": 0,
+    "network_calls": 38,
+    "cache_hits": 19,
     "retries": 0
   },
-  "n_movers_rows": 0,
-  "paths": {},
-  "run_at": "2026-11-29T02:44:29"
+  "n_movers_rows": 400,
+  "paths": {
+    "csv": "outputs/20261127/movers.csv",
+    "md": "outputs/20261127/movers.md",
+    "daily_csv": "docs/results/daily/20261127.csv",
+    "daily_md": "docs/results/daily/20261127.md"
+  },
+  "run_at": "2026-11-30T03:03:37"
 }
