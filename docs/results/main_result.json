@@ -1,24 +1,24 @@
 {
-  "base_date": "20261203",
-  "T": "20261202",
+  "base_date": "20261204",
+  "T": "20261203",
   "note": null,
   "top_n": 20,
   "exit_code": 0,
-  "total_sec": 85.7,
+  "total_sec": 83.8,
   "combos": [
     {
       "market": "KOSPI",
       "period": "1d",
       "ok": true,
       "window": {
-        "ref_date": "20261202",
-        "from": "20261202",
-        "base_date": "20261201"
+        "ref_date": "20261203",
+        "from": "20261203",
+        "base_date": "20261202"
       },
-      "from": "20261202",
-      "base_date": "20261201",
+      "from": "20261203",
+      "base_date": "20261202",
       "n_calc_rows": 802,
-      "market_ret": 1.216369134349371,
+      "market_ret": 3.1672169396843586,
       "inputs": {
         "n_price_change": 935,
         "n_delisted_rows": 0,
@@ -27,20 +27,20 @@
       },
       "excess_stats": {
         "count": 802.0,
-        "mean": -0.846,
-        "std": 2.815,
-        "min": -11.51,
-        "25%": -1.892,
-        "50%": -1.063,
-        "75%": -0.026,
-        "max": 28.784
+        "mean": -1.105,
+        "std": 3.15,
+        "min": -10.041,
+        "25%": -2.965,
+        "50%": -1.841,
+        "75%": -0.008,
+        "max": 22.937
       },
       "error": null,
       "error_class": null,
       "timings": {
-        "window": 1.34,
-        "index_ohlcv": 7.33,
-        "price_change": 2.84,
+        "window": 1.37,
+        "index_ohlcv": 7.23,
+        "price_change": 2.94,
         "calc": 0.01,
         "rank": 0.01
       },
@@ -51,14 +51,14 @@
       "period": "1w",
       "ok": true,
       "window": {
-        "ref_date": "20261125",
-        "from": "20261125",
-        "base_date": "20261124"
+        "ref_date": "20261126",
+        "from": "20261126",
+        "base_date": "20261125"
       },
-      "from": "20261125",
-      "base_date": "20261124",
+      "from": "20261126",
+      "base_date": "20261125",
       "n_calc_rows": 803,
-      "market_ret": 6.84834090087354,
+      "market_ret": 17.472235290611415,
       "inputs": {
         "n_price_change": 935,
         "n_delisted_rows": 0,
@@ -67,20 +67,20 @@
       },
       "excess_stats": {
         "count": 803.0,
-        "mean": -1.382,
-        "std": 7.794,
-        "min": -24.527,
-        "25%": -5.848,
-        "50%": -2.904,
-        "75%": 1.605,
-        "max": 52.375
+        "mean": -8.527,
+        "std": 10.898,
+        "min": -32.704,
+        "25%": -15.163,
+        "50%": -11.355,
+        "75%": -4.727,
+        "max": 44.472
       },
       "error": null,
       "error_class": null,
       "timings": {
-        "window": 2.57,
-        "index_ohlcv": 1.3,
-        "price_change": 2.64,
+        "window": 2.55,
+        "index_ohlcv": 1.29,
+        "price_change": 2.5,
         "calc": 0.01,
         "rank": 0.01
       },
@@ -91,14 +91,14 @@
       "period": "1m",
       "ok": true,
       "window": {
-        "ref_date": "20261102",
-        "from": "20261102",
-        "base_date": "20261030"
+        "ref_date": "20261103",
+        "from": "20261103",
+        "base_date": "20261102"
       },
-      "from": "20261102",
-      "base_date": "20261030",
+      "from": "20261103",
+      "base_date": "20261102",
       "n_calc_rows": 805,
-      "market_ret": -6.663711841751674,
+      "market_ret": -5.816783522327729,
       "inputs": {
         "n_price_change": 939,
         "n_delisted_rows": 4,
@@ -107,20 +107,20 @@
       },
       "excess_stats": {
         "count": 805.0,
-        "mean": 6.117,
-        "std": 13.111,
-        "min": -42.499,
-        "25%": -0.67,
-        "50%": 5.112,
-        "75%": 11.415,
-        "max": 127.81
+        "mean": 5.669,
+        "std": 12.363,
+        "min": -43.687,
+        "25%": -0.507,
+        "50%": 4.653,
+        "75%": 10.587,
+        "max": 103.888
       },
       "error": null,
       "error_class": null,
       "timings": {
-        "window": 2.63,
-        "index_ohlcv": 1.45,
-        "price_change": 2.74,
+        "window": 2.6,
+        "index_ohlcv": 1.27,
+        "price_change": 2.59,
         "calc": 0.01,
         "rank": 0.01
       },
@@ -131,14 +131,14 @@
       "period": "6m",
       "ok": true,
       "window": {
-        "ref_date": "20260602",
-        "from": "20260602",
-        "base_date": "20260601"
+        "ref_date": "20260603",
+        "from": "20260604",
+        "base_date": "20260602"
       },
-      "from": "20260602",
-      "base_date": "20260601",
+      "from": "20260604",
+      "base_date": "20260602",
       "n_calc_rows": 809,
-      "market_ret": -39.13713335108404,
+      "market_ret": -37.30300210532535,
       "inputs": {
         "n_price_change": 948,
         "n_delisted_rows": 15,
@@ -147,20 +147,20 @@
       },
       "excess_stats": {
         "count": 809.0,
-        "mean": 23.815,
-        "std": 28.306,
-        "min": -40.536,
-        "25%": 6.555,
-        "50%": 23.297,
-        "75%": 35.995,
-        "max": 240.111
+        "mean": 24.362,
+        "std": 28.278,
+        "min": -39.121,
+        "25%": 8.525,
+        "50%": 22.958,
+        "75%": 35.436,
+        "max": 283.555
       },
       "error": null,
       "error_class": null,
       "timings": {
-        "window": 2.54,
-        "index_ohlcv": 1.32,
-        "price_change": 3.72,
+        "window": 2.55,
+        "index_ohlcv": 1.27,
+        "price_change": 3.41,
         "calc": 0.01,
         "rank": 0.01
       },
@@ -171,14 +171,14 @@
       "period": "1y",
       "ok": true,
       "window": {
-        "ref_date": "20251202",
-        "from": "20251202",
-        "base_date": "20251201"
+        "ref_date": "20251203",
+        "from": "20251203",
+        "base_date": "20251202"
       },
-      "from": "20251202",
-      "base_date": "20251201",
+      "from": "20251203",
+      "base_date": "20251202",
       "n_calc_rows": 815,
-      "market_ret": 36.43763216227038,
+      "market_ret": 38.13183209718321,
       "inputs": {
         "n_price_change": 958,
         "n_delisted_rows": 27,
@@ -187,20 +187,20 @@
       },
       "excess_stats": {
         "count": 815.0,
-        "mean": -45.995,
-        "std": 46.893,
-        "min": -124.506,
-        "25%": -69.94,
-        "50%": -51.935,
-        "75%": -34.254,
-        "max": 530.03
+        "mean": -46.794,
+        "std": 47.691,
+        "min": -126.434,
+        "25%": -70.257,
+        "50%": -53.516,
+        "75%": -34.923,
+        "max": 517.544
       },
       "error": null,
       "error_class": null,
       "timings": {
-        "window": 2.52,
-        "index_ohlcv": 1.29,
-        "price_change": 4.23,
+        "window": 2.61,
+        "index_ohlcv": 1.45,
+        "price_change": 4.13,
         "calc": 0.01,
         "rank": 0.01
       },
@@ -211,36 +211,36 @@
       "period": "1d",
       "ok": true,
       "window": {
-        "ref_date": "20261202",
-        "from": "20261202",
-        "base_date": "20261201"
+        "ref_date": "20261203",
+        "from": "20261203",
+        "base_date": "20261202"
       },
-      "from": "20261202",
-      "base_date": "20261201",
-      "n_calc_rows": 1615,
-      "market_ret": 0.0655988629530535,
+      "from": "20261203",
+      "base_date": "20261202",
+      "n_calc_rows": 1613,
+      "market_ret": 3.2682327232996355,
       "inputs": {
-        "n_price_change": 1836,
+        "n_price_change": 1837,
         "n_delisted_rows": 0,
         "index_rows": 2,
-        "n_market_cap": 1836
+        "n_market_cap": 1837
       },
       "excess_stats": {
-        "count": 1615.0,
-        "mean": 0.334,
-        "std": 3.805,
-        "min": -23.024,
-        "25%": -1.271,
-        "50%": 0.095,
-        "75%": 1.434,
-        "max": 29.934
+        "count": 1613.0,
+        "mean": -0.512,
+        "std": 4.304,
+        "min": -21.787,
+        "25%": -2.804,
+        "50%": -1.261,
+        "75%": 0.816,
+        "max": 26.732
       },
       "error": null,
       "error_class": null,
       "timings": {
         "window": 0.0,
-        "index_ohlcv": 1.28,
-        "price_change": 2.98,
+        "index_ohlcv": 1.34,
+        "price_change": 2.89,
         "calc": 0.01,
         "rank": 0.01
       },
@@ -251,36 +251,36 @@
       "period": "1w",
       "ok": true,
       "window": {
-        "ref_date": "20261125",
-        "from": "20261125",
-        "base_date": "20261124"
+        "ref_date": "20261126",
+        "from": "20261126",
+        "base_date": "20261125"
       },
-      "from": "20261125",
-      "base_date": "20261124",
-      "n_calc_rows": 1615,
-      "market_ret": 9.959752507959397,
+      "from": "20261126",
+      "base_date": "20261125",
+      "n_calc_rows": 1613,
+      "market_ret": 16.213266937169557,
       "inputs": {
         "n_price_change": 1837,
         "n_delisted_rows": 2,
         "index_rows": 7,
-        "n_market_cap": 1836
+        "n_market_cap": 1837
       },
       "excess_stats": {
-        "count": 1615.0,
-        "mean": -1.774,
-        "std": 10.114,
-        "min": -36.742,
-        "25%": -7.461,
-        "50%": -3.558,
-        "75%": 1.938,
-        "max": 70.664
+        "count": 1613.0,
+        "mean": -2.77,
+        "std": 13.252,
+        "min": -37.964,
+        "25%": -11.673,
+        "50%": -5.444,
+        "75%": 2.909,
+        "max": 97.183
       },
       "error": null,
       "error_class": null,
       "timings": {
         "window": 0.0,
-        "index_ohlcv": 1.27,
-        "price_change": 2.7,
+        "index_ohlcv": 1.29,
+        "price_change": 2.85,
         "calc": 0.01,
         "rank": 0.01
       },
@@ -291,36 +291,36 @@
       "period": "1m",
       "ok": true,
       "window": {
-        "ref_date": "20261102",
-        "from": "20261102",
-        "base_date": "20261030"
+        "ref_date": "20261103",
+        "from": "20261103",
+        "base_date": "20261102"
       },
-      "from": "20261102",
-      "base_date": "20261030",
-      "n_calc_rows": 1612,
-      "market_ret": 1.0795438858058004,
+      "from": "20261103",
+      "base_date": "20261102",
+      "n_calc_rows": 1611,
+      "market_ret": 2.964486083119988,
       "inputs": {
-        "n_price_change": 1828,
+        "n_price_change": 1829,
         "n_delisted_rows": 4,
         "index_rows": 24,
-        "n_market_cap": 1836
+        "n_market_cap": 1837
       },
       "excess_stats": {
-        "count": 1612.0,
-        "mean": -0.87,
-        "std": 16.953,
-        "min": -75.402,
-        "25%": -9.904,
-        "50%": -2.305,
-        "75%": 6.074,
-        "max": 111.73
+        "count": 1611.0,
+        "mean": -1.175,
+        "std": 17.709,
+        "min": -70.127,
+        "25%": -10.644,
+        "50%": -3.016,
+        "75%": 5.664,
+        "max": 117.754
       },
       "error": null,
       "error_class": null,
       "timings": {
         "window": 0.0,
         "index_ohlcv": 1.31,
-        "price_change": 2.59,
+        "price_change": 2.85,
         "calc": 0.01,
         "rank": 0.01
       },
@@ -331,36 +331,36 @@
       "period": "6m",
       "ok": true,
       "window": {
-        "ref_date": "20260602",
-        "from": "20260602",
-        "base_date": "20260601"
+        "ref_date": "20260603",
+        "from": "20260604",
+        "base_date": "20260602"
       },
-      "from": "20260602",
-      "base_date": "20260601",
-      "n_calc_rows": 1581,
-      "market_ret": -30.268658990695496,
+      "from": "20260604",
+      "base_date": "20260602",
+      "n_calc_rows": 1579,
+      "market_ret": -26.305273724939816,
       "inputs": {
         "n_price_change": 1822,
         "n_delisted_rows": 37,
         "index_rows": 126,
-        "n_market_cap": 1836
+        "n_market_cap": 1837
       },
       "excess_stats": {
-        "count": 1581.0,
-        "mean": 11.474,
-        "std": 32.52,
-        "min": -57.744,
+        "count": 1579.0,
+        "mean": 10.939,
+        "std": 32.91,
+        "min": -62.062,
         "25%": -7.104,
-        "50%": 7.877,
-        "75%": 24.094,
-        "max": 541.0
+        "50%": 7.461,
+        "75%": 23.126,
+        "max": 553.622
       },
       "error": null,
       "error_class": null,
       "timings": {
         "window": 0.0,
-        "index_ohlcv": 1.31,
-        "price_change": 3.85,
+        "index_ohlcv": 1.29,
+        "price_change": 3.83,
         "calc": 0.01,
         "rank": 0.01
       },
@@ -371,36 +371,36 @@
       "period": "1y",
       "ok": true,
       "window": {
-        "ref_date": "20251202",
-        "from": "20251202",
-        "base_date": "20251201"
+        "ref_date": "20251203",
+        "from": "20251203",
+        "base_date": "20251202"
       },
-      "from": "20251202",
-      "base_date": "20251201",
-      "n_calc_rows": 1553,
-      "market_ret": -20.618400225503585,
+      "from": "20251203",
+      "base_date": "20251202",
+      "n_calc_rows": 1551,
+      "market_ret": -18.557333965231248,
       "inputs": {
         "n_price_change": 1812,
         "n_delisted_rows": 71,
         "index_rows": 246,
-        "n_market_cap": 1836
+        "n_market_cap": 1837
       },
       "excess_stats": {
-        "count": 1553.0,
-        "mean": 6.545,
-        "std": 60.087,
-        "min": -71.311,
-        "25%": -23.88,
-        "50%": -5.882,
-        "75%": 16.721,
-        "max": 751.417
+        "count": 1551.0,
+        "mean": 6.241,
+        "std": 61.515,
+        "min": -73.697,
+        "25%": -25.204,
+        "50%": -7.157,
+        "75%": 16.19,
+        "max": 724.162
       },
       "error": null,
       "error_class": null,
       "timings": {
         "window": 0.0,
-        "index_ohlcv": 1.33,
-        "price_change": 5.03,
+        "index_ohlcv": 1.38,
+        "price_change": 4.89,
         "calc": 0.01,
         "rank": 0.01
       },
@@ -444,15 +444,15 @@
       "steps": [
         [
           "listed",
-          1836
+          1837
         ],
         [
           "-etf",
-          1836
+          1837
         ],
         [
           "-etn",
-          1836
+          1837
         ],
         [
           "-spac",
@@ -464,7 +464,7 @@
         ],
         [
           "-administrative",
-          1628
+          1626
         ]
       ],
       "warnings": []
@@ -475,15 +475,15 @@
   ],
   "failure": null,
   "timings": {
-    "resolve_base_date": 5.6,
-    "etf_tickers": 3.57,
+    "resolve_base_date": 4.94,
+    "etf_tickers": 3.83,
     "etn_tickers": 1.0,
-    "KOSPI/listed": 3.49,
-    "KOSPI/administrative": 2.43,
-    "KOSPI/market_cap": 1.67,
-    "KOSDAQ/listed": 1.88,
+    "KOSPI/listed": 1.74,
+    "KOSPI/administrative": 2.94,
+    "KOSPI/market_cap": 1.95,
+    "KOSDAQ/listed": 1.87,
     "KOSDAQ/administrative": 0.0,
-    "KOSDAQ/market_cap": 1.77
+    "KOSDAQ/market_cap": 1.66
   },
   "fetch_stats": {
     "network_calls": 37,
@@ -492,10 +492,10 @@
   },
   "n_movers_rows": 400,
   "paths": {
-    "csv": "outputs/20261202/movers.csv",
-    "md": "outputs/20261202/movers.md",
-    "daily_csv": "docs/results/daily/20261202.csv",
-    "daily_md": "docs/results/daily/20261202.md"
+    "csv": "outputs/20261203/movers.csv",
+    "md": "outputs/20261203/movers.md",
+    "daily_csv": "docs/results/daily/20261203.csv",
+    "daily_md": "docs/results/daily/20261203.md"
   },
-  "run_at": "2026-12-02T17:09:15"
+  "run_at": "2026-12-03T21:17:36"
 }
