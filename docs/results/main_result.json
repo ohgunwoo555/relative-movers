@@ -1,10 +1,10 @@
 {
-  "base_date": "20261208",
+  "base_date": "20261209",
   "T": null,
   "note": null,
   "top_n": 20,
   "exit_code": 1,
-  "total_sec": 43.7,
+  "total_sec": 42.1,
   "combos": [],
   "failures": [],
   "universes": {},
@@ -21,7 +21,7 @@
     "error": "pykrx import/KRX 로그인 3회 실패 [자격증명] HTTP 200 | RuntimeError: KRX 로그인 실패: 세션 미인증 (자격 증명을 확인하세요) | body(probe:login_page): <!DOCTYPE html> <html lang=\"ko\"> <head> <title>로그인 - KRX | KRX Data Marketplace</title> <meta charset=\"utf-8\"> <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1,"
   },
   "timings": {
-    "resolve_base_date": 43.68
+    "resolve_base_date": 42.1
   },
   "fetch_stats": {
     "network_calls": 0,
@@ -30,5 +30,5 @@
   },
   "n_movers_rows": 0,
   "paths": {},
-  "run_at": "2026-12-08T07:21:56"
+  "run_at": "2026-12-09T06:17:54"
 }
