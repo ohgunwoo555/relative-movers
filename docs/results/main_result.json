@@ -1,34 +1,24 @@
 {
-  "base_date": "20261211",
+  "base_date": "20261212",
   "T": null,
-  "note": null,
+  "note": "20261212 는 휴장일(주말) — 종료 (exit 3)",
   "top_n": 20,
-  "exit_code": 1,
-  "total_sec": 42.1,
+  "exit_code": 3,
+  "total_sec": 0.0,
   "combos": [],
   "failures": [],
   "universes": {},
-  "warnings": [
-    "KRX 접근 불가 [자격증명]: pykrx import/KRX 로그인 3회 실패 [자격증명] HTTP 200 | RuntimeError: KRX 로그인 실패: 세션 미인증 (자격 증명을 확인하세요) | body(probe:login_page): <!DOCTYPE html> <html lang=\"ko\"> <head> <title>로그인 - KRX | KRX Data Marketplace</title> <meta charset=\"utf-8\"> <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"> <m"
-  ],
-  "failure": {
-    "classification": "자격증명",
-    "http_status": 200,
-    "body_head": "<!DOCTYPE html> <html lang=\"ko\"> <head> <title>로그인 - KRX | KRX Data Marketplace</title> <meta charset=\"utf-8\"> <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1,",
-    "body_source": "probe:login_page",
-    "exception": "RuntimeError: KRX 로그인 실패: 세션 미인증 (자격 증명을 확인하세요)",
-    "probe_error": null,
-    "error": "pykrx import/KRX 로그인 3회 실패 [자격증명] HTTP 200 | RuntimeError: KRX 로그인 실패: 세션 미인증 (자격 증명을 확인하세요) | body(probe:login_page): <!DOCTYPE html> <html lang=\"ko\"> <head> <title>로그인 - KRX | KRX Data Marketplace</title> <meta charset=\"utf-8\"> <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1,"
-  },
+  "warnings": [],
+  "failure": null,
   "timings": {
-    "resolve_base_date": 42.14
+    "resolve_base_date": 0.0
   },
   "fetch_stats": {
     "network_calls": 0,
     "cache_hits": 0,
-    "retries": 3
+    "retries": 0
   },
   "n_movers_rows": 0,
   "paths": {},
-  "run_at": "2026-12-11T11:16:33"
+  "run_at": "2026-12-12T11:37:57"
 }
